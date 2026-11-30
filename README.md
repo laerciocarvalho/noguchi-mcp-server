@@ -76,6 +76,9 @@ protocolo.
   -----------------------------------------------------------------------
   Tool                                Descrição
   ----------------------------------- -----------------------------------
+  `get_menu_categories`               Lista as categorias disponíveis no
+                                      cardápio
+                                      
   `get_menu`                          Retorna o cardápio completo
 
   `get_pizza_details`                 Retorna os detalhes de uma pizza
@@ -87,10 +90,8 @@ protocolo.
   `get_cheapest_pizza`                Localiza as pizzas de menor preço
                                       que atendem aos critérios
                                       informados
-
-  `get_menu_categories`               Lista as categorias disponíveis no
-                                      cardápio
-  -----------------------------------------------------------------------
+                                      
+-----------------------------------------------------------------------
 
 ### Resources
 
@@ -102,6 +103,7 @@ protocolo.
 
   `menu://ingredients`                Disponibiliza a relação de
                                       ingredientes presentes no catálogo
+                                      
   -----------------------------------------------------------------------
 
 ### Prompt
