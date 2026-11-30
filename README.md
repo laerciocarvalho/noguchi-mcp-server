@@ -50,8 +50,6 @@ tests/
 
 ### Responsabilidades das camadas
 
-  -----------------------------------------------------------------------
-  Camada                              Responsabilidade
   ----------------------------------- -----------------------------------
   **Domain**                          Entidades, objetos de valor, enums
                                       e regras de negócio
@@ -183,7 +181,7 @@ Algumas decisões técnicas adotadas durante o desenvolvimento:
     capacidades ficam expostas pelo servidor.
 -   **Catálogo JSON na versão inicial:** mantém a solução simples e
     permite concentrar o escopo na implementação do MCP e na integração
-    com os dados de negócio.
+    com os dados de negócio, além de o catálogo de pizzas da Noguchi quase nunca mudar.
 -   **Precificação separada da entidade Pizza:** os preços são definidos
     por categoria e tamanho, evitando duplicar informações de preço em
     cada produto.
@@ -223,7 +221,4 @@ proteção e operação.
 ## Autor
 
 **Laércio Carvalho**\
-Desenvolvedor Backend .NET \| Integrações Corporativas \| Aplicações com
-IA
-
 GitHub: [github.com/laerciocarvalho](https://github.com/laerciocarvalho)
