@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Noguchi.Mcp/Noguchi.Mcp.csproj" />
+    <Project Path="src/Noguchi.Application/Noguchi.Application.csproj" />
+    <Project Path="src/Noguchi.Domain/Noguchi.Domain.csproj" />
+    <Project Path="src/Noguchi.Infrastructure/Noguchi.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Noguchi.Application.Tests/Noguchi.Application.Tests.csproj" Id="e4988fb2-328e-49e6-a15f-e9b255f8456c" />
+    <Project Path="tests/Noguchi.Domain.Tests/Noguchi.Domain.Tests.csproj" />
+    <Project Path="tests/Noguchi.Infrastructure.Tests/Noguchi.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>

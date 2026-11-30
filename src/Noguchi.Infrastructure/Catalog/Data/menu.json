@@ -1,0 +1,492 @@
+{
+  "pricing": [
+    {
+      "category": "Traditional",
+      "size": "Small",
+      "amount": 40.00
+    },
+    {
+      "category": "Traditional",
+      "size": "Large",
+      "amount": 60.00
+    },
+    {
+      "category": "Traditional",
+      "size": "Giant",
+      "amount": 85.00
+    },
+
+    {
+      "category": "Special",
+      "size": "Small",
+      "amount": 45.00
+    },
+    {
+      "category": "Special",
+      "size": "Large",
+      "amount": 75.00
+    },
+    {
+      "category": "Special",
+      "size": "Giant",
+      "amount": 105.00
+    },
+
+    {
+      "category": "Premium",
+      "size": "Small",
+      "amount": 55.00
+    },
+    {
+      "category": "Premium",
+      "size": "Large",
+      "amount": 85.00
+    },
+    {
+      "category": "Premium",
+      "size": "Giant",
+      "amount": 120.00
+    },
+
+    {
+      "category": "TraditionalDessert",
+      "size": "Small",
+      "amount": 40.00
+    },
+    {
+      "category": "TraditionalDessert",
+      "size": "Large",
+      "amount": 60.00
+    },
+    {
+      "category": "TraditionalDessert",
+      "size": "Giant",
+      "amount": 85.00
+    },
+
+    {
+      "category": "SpecialDessert",
+      "size": "Small",
+      "amount": 45.00
+    },
+    {
+      "category": "SpecialDessert",
+      "size": "Large",
+      "amount": 75.00
+    },
+    {
+      "category": "SpecialDessert",
+      "size": "Giant",
+      "amount": 105.00
+    },
+
+    {
+      "category": "PremiumDessert",
+      "size": "Small",
+      "amount": 55.00
+    },
+    {
+      "category": "PremiumDessert",
+      "size": "Large",
+      "amount": 85.00
+    },
+    {
+      "category": "PremiumDessert",
+      "size": "Giant",
+      "amount": 120.00
+    }
+  ],
+  "pizzas": [
+    {
+      "id": "pizza-001",
+      "name": "Alho frito",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Alho frito", "Orégano" ]
+    },
+    {
+      "id": "pizza-002",
+      "name": "Americana",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Bacon", "Cebola", "Ovos", "Orégano" ]
+    },
+    {
+      "id": "pizza-003",
+      "name": "Bacon",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Bacon", "Orégano" ]
+    },
+    {
+      "id": "pizza-004",
+      "name": "Brócolis",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Brócolis", "Bacon", "Orégano" ]
+    },
+    {
+      "id": "pizza-005",
+      "name": "Caipira",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Frango desfiado", "Milho", "Ovos", "Orégano" ]
+    },
+    {
+      "id": "pizza-006",
+      "name": "Calabresa",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Orégano" ]
+    },
+    {
+      "id": "pizza-007",
+      "name": "Calabresa e cebola",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Cebola", "Orégano" ]
+    },
+    {
+      "id": "pizza-008",
+      "name": "Calabresa e cheddar cremoso",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Cheddar cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-009",
+      "name": "Canadense",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Lombo", "Champignon", "Requeijão cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-010",
+      "name": "Catubresa",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-011",
+      "name": "Champignon",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Champignon", "Orégano" ]
+    },
+    {
+      "id": "pizza-012",
+      "name": "Crocante 1",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Bacon", "Batata palha", "Orégano" ]
+    },
+    {
+      "id": "pizza-013",
+      "name": "Crocante 2",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Cheddar cremoso", "Batata palha", "Orégano" ]
+    },
+    {
+      "id": "pizza-014",
+      "name": "Escarola",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Escarola", "Bacon", "Requeijão cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-015",
+      "name": "Francesa",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Bacon", "Alho frito", "Orégano" ]
+    },
+    {
+      "id": "pizza-016",
+      "name": "Frango catupiry",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Frango desfiado", "Requeijão cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-017",
+      "name": "Frango com cheddar cremoso",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Frango desfiado", "Cheddar cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-018",
+      "name": "Franpalha",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Frango desfiado", "Requeijão cremoso", "Cheddar cremoso", "Batata palha", "Orégano" ]
+    },
+    {
+      "id": "pizza-019",
+      "name": "Havaiana",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Lombo", "Creme de leite", "Abacaxi em caldas", "Orégano" ]
+    },
+    {
+      "id": "pizza-020",
+      "name": "Lombo",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Lombo", "Orégano" ]
+    },
+    {
+      "id": "pizza-021",
+      "name": "Margherita",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Tomate", "Parmesão", "Manjericão" ]
+    },
+    {
+      "id": "pizza-022",
+      "name": "Milho",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Milho", "Orégano" ]
+    },
+    {
+      "id": "pizza-023",
+      "name": "Milho e bacon",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Bacon", "Milho", "Orégano" ]
+    },
+    {
+      "id": "pizza-024",
+      "name": "Mussarela",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Tomate", "Orégano" ]
+    },
+    {
+      "id": "pizza-025",
+      "name": "Napolitana",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Tomate", "Orégano" ]
+    },
+    {
+      "id": "pizza-026",
+      "name": "Palmito",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Palmito", "Orégano" ]
+    },
+    {
+      "id": "pizza-027",
+      "name": "Parmegiana",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Molho de tomate", "Parmesão", "Orégano" ]
+    },
+    {
+      "id": "pizza-028",
+      "name": "Paulista",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Milho", "Palmito", "Pimentão", "Orégano" ]
+    },
+    {
+      "id": "pizza-029",
+      "name": "Picante",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Cebola", "Tomate", "Pimentão", "Pimenta calabresa", "Orégano" ]
+    },
+    {
+      "id": "pizza-030",
+      "name": "Portuguesa",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Cebola", "Ovos", "Orégano" ]
+    },
+    {
+      "id": "pizza-031",
+      "name": "Quatro queijos",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Requeijão cremoso", "Provolone", "Parmesão", "Orégano" ]
+    },
+    {
+      "id": "pizza-032",
+      "name": "Siciliana",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Bacon", "Pimentão", "Champignon", "Orégano" ]
+    },
+    {
+      "id": "pizza-033",
+      "name": "Sublime",
+      "category": "Traditional",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Alho frito", "Cebola", "Gorgonzola", "Orégano" ]
+    },
+    {
+      "id": "pizza-034",
+      "name": "Tanto faz",
+      "category": "Special",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Bacon", "Milho", "Tomate", "Cheddar cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-035",
+      "name": "Vegetariana",
+      "category": "Special",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Milho", "Palmito", "Champignon", "Ovos", "Orégano" ]
+    },
+    {
+      "id": "pizza-036",
+      "name": "Vernazza",
+      "category": "Special",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Lombo", "Cebola", "Provolone", "Orégano" ]
+    },
+    {
+      "id": "pizza-037",
+      "name": "Atum",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Atum ralado", "Orégano" ]
+    },
+    {
+      "id": "pizza-038",
+      "name": "Bolonhesa",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Carne moída com molho de tomate", "Tomate", "Pimentão", "Orégano"
+      ]
+    },
+    {
+      "id": "pizza-039",
+      "name": "Cinco queijos",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Requeijão cremoso", "Provolone", "Parmesão", "Gorgonzola", "Orégano" ]
+    },
+    {
+      "id": "pizza-040",
+      "name": "Bacon ao quatro queijos",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Bacon", "Requeijão cremoso", "Provolone", "Parmesão", "Orégano" ]
+    },
+    {
+      "id": "pizza-041",
+      "name": "Brócolis ao quatro queijos",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Brócolis", "Requeijão cremoso", "Provolone", "Parmesão", "Orégano" ]
+    },
+    {
+      "id": "pizza-042",
+      "name": "Moda da casa",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Presunto", "Bacon", "Milho", "Tomate", "Requeijão cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-043",
+      "name": "Moda da casa 2",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Calabresa", "Presunto", "Champignon", "Ovos", "Pimentão", "Cheddar cremoso", "Orégano" ]
+    },
+    {
+      "id": "pizza-044",
+      "name": "Pasqualina",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Frango desfiado", "Bacon", "Creme de leite", "Parmesão", "Orégano" ]
+    },
+    {
+      "id": "pizza-045",
+      "name": "Seis queijos",
+      "category": "Premium",
+      "ingredients": [ "Molho gourmet", "Mussarela", "Requeijão cremoso", "Cheddar cremoso", "Provolone", "Parmesão", "Gorgonzola", "Orégano" ]
+    },
+    {
+      "id": "pizza-046",
+      "name": "Banana e canela",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Banana", "Canela", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-047",
+      "name": "Banana e choco branco",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Banana", "Chocolate branco", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-048",
+      "name": "Banana e choco preto",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Banana", "Chocolate preto", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-049",
+      "name": "Banana e doce de leite",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Banana", "Doce de leite", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-050",
+      "name": "Beijinho",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate branco", "Coco ralado", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-051",
+      "name": "Chocolate",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-052",
+      "name": "Chocolate branco",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate branco", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-053",
+      "name": "Dois amores",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Chocolate branco", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-054",
+      "name": "Oreo",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Bolacha oreo", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-055",
+      "name": "Oreo com choco branco",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate branco", "Bolacha oreo", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-056",
+      "name": "Prestígio",
+      "category": "TraditionalDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Coco ralado", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-057",
+      "name": "Blanquita",
+      "category": "SpecialDessert",
+      "ingredients": [ "Creme de leite", "Mussarela", "Chocolate branco", "Abacaxi em caldas", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-058",
+      "name": "California",
+      "category": "SpecialDessert",
+      "ingredients": [ "Creme de leite", "Mussarela", "Pêssego em caldas", "Figo em caldas", "Abacaxi em caldas", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-059",
+      "name": "Charge",
+      "category": "SpecialDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Amendoim", "Doce de leite" ]
+    },
+    {
+      "id": "pizza-060",
+      "name": "Confeti",
+      "category": "SpecialDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Confeti", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-061",
+      "name": "Confeti com choco branco",
+      "category": "SpecialDessert",
+      "ingredients": [ "Mussarela", "Chocolate branco", "Confeti", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-062",
+      "name": "Kit Kat",
+      "category": "PremiumDessert",
+      "ingredients": [ "Creme de leite", "Mussarela", "Chocolate preto", "Bombom de kit kat", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-063",
+      "name": "Lua de mel",
+      "category": "PremiumDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Chocolate branco", "Morango" ]
+    },
+    {
+      "id": "pizza-064",
+      "name": "Sensação",
+      "category": "PremiumDessert",
+      "ingredients": [ "Mussarela", "Chocolate preto", "Morango", "Creme de morango", "Leite condensado" ]
+    },
+    {
+      "id": "pizza-065",
+      "name": "Tentação",
+      "category": "PremiumDessert",
+      "ingredients": [ "Mussarela", "Chocolate branco", "Morango", "Creme de morango", "Leite condensado" ]
+    }
+  ]
+}
